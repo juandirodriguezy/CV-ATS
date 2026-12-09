@@ -25,40 +25,52 @@
         <!-- Resumen Profesional -->
         <section id="resumen">
             <h2>Resumen Profesional</h2>
-            <p>Estudiante de Tecnología en Desarrollo de Software en la Universidad de San Buenaventura con sólida formación en desarrollo web full-stack y aplicaciones móviles nativas en <strong>Android (Kotlin)</strong>. Experiencia práctica en el diseño e implementación de arquitecturas <strong>MVVM</strong>, APIs REST modulares con <strong>Node.js/Express</strong>, interfaces reactivas con <strong>React</strong> y administración de bases de datos relacionales y NoSQL en <strong>PostgreSQL</strong>, <strong>MySQL</strong> y <strong>Cloud Firestore</strong>. Enfoque riguroso en seguridad (JWT, Bcrypt, Security Rules), orquestación de eventos asíncronos y código limpio.</p>
+            <p>Estudiante de Tecnología en Desarrollo de Software en la Universidad de San Buenaventura con sólida formación en desarrollo web full-stack y aplicaciones móviles nativas en <strong>Android (Kotlin)</strong>. Experiencia práctica en el diseño e implementación de interfaces reactivas con <strong>React</strong> y <strong>Tailwind CSS</strong>, APIs REST modulares con <strong>Node.js/Express</strong>, arquitecturas <strong>MVVM</strong> y bases de datos en <strong>PostgreSQL/PostGIS</strong>, <strong>MySQL</strong> y <strong>Cloud Firestore</strong>. Enfoque riguroso en seguridad (JWT, Bcrypt, Security Rules), geolocalización, orquestación asíncrona y código limpio.</p>
         </section>
 
         <!-- Experiencia Práctica y Proyectos de Desarrollo -->
         <section id="experiencia">
             <h2>Experiencia en Desarrollo de Software</h2>
-            
-            <!-- Proyecto 1: ALIMOP -->
+
+            <!-- Proyecto 1: SADYA -->
             <article class="experiencia-item">
+                <div class="item-header">
+                    <h3>Desarrollador Full-Stack &ndash; Proyecto SADYA (Marketplace de Seguridad Alimentaria)</h3>
+                    <span class="fecha">2026 &ndash; Actualidad</span>
+                </div>
+                <p class="institucion"><em>Proyecto Full-Stack &bull; React 19, Tailwind CSS 4, Express 5, PostgreSQL + PostGIS</em></p>
+                <ul>
+                    <li>Plataforma web multi-rol (Cliente, Productor/Campesino, Tienda, Domiciliario y Fundación) en <strong>React 19</strong>, <strong>Vite 8</strong> y <strong>Tailwind CSS 4</strong> para comercializar excedentes de alimentos con descuento y canalizar donaciones a fundaciones.</li>
+                    <li>API REST modular en <strong>Node.js (ESM)</strong> y <strong>Express 5</strong> (19 endpoints) conectada a <strong>PostgreSQL + PostGIS</strong> (<code>GEOGRAPHY(POINT, 4326)</code>, <code>ST_DistanceSphere</code>) para cálculo de proximidad, visibilidad B2B/B2C y trigger de inmutabilidad (<code>trg_proteger_historico</code>).</li>
+                    <li>Autenticación con <strong>Bcrypt</strong>, login sin contraseña vía OTP por SMS (<strong>Twilio</strong>) para productores, recuperación SMTP (<strong>Nodemailer</strong>) y módulo de vendedor con publicación, donación, descarte y perfiles con bloqueo fiscal.</li>
+                </ul>
+            </article>
+
+            <!-- Proyecto 2: ALIMOP -->
+            <article class="experiencia-item" style="margin-top: 6px;">
                 <div class="item-header">
                     <h3>Desarrollador Full-Stack &ndash; Proyecto ALIMOP (Marketplace de Alimentos)</h3>
                     <span class="fecha">Feb 2024 &ndash; Actualidad</span>
                 </div>
-                <p class="institucion"><em>Universidad de San Buenaventura | Web Full-Stack &bull; React, Node.js, PostgreSQL</em></p>
+                <p class="institucion"><em>Universidad de San Buenaventura &bull; React 18, Node.js, Express, PostgreSQL</em></p>
                 <ul>
-                    <li>Diseño e implementación de plataforma web marketplace B2B/B2C para conectar proveedores de alimentos con clientes finales, optimizando la cadena de suministro y la gestión de inventario.</li>
-                    <li>Desarrollo de API RESTful modular con <strong>Node.js</strong> y <strong>Express</strong> (11+ endpoints) con control de sesiones seguras mediante <strong>JWT</strong> y <strong>Bcrypt</strong>.</li>
-                    <li>Modelado de base de datos relacional en <strong>PostgreSQL</strong> con connection pooling parametrizado (<code>pg pool</code>) para prevenir inyecciones SQL y garantizar integridad referencial.</li>
-                    <li>Construcción de SPA reactiva con <strong>React 18</strong>, <strong>Vite</strong> y Bootstrap 5; integración multimedia con <strong>Multer</strong> y <strong>ImageKit CDN</strong>; pruebas con <strong>Jest</strong> y <strong>Supertest</strong>.</li>
+                    <li>API RESTful modular en <strong>Node.js</strong> y <strong>Express</strong> (11+ endpoints) con control de sesiones seguras mediante <strong>JWT</strong> y encriptación <strong>Bcrypt</strong> para gestión de inventarios y órdenes.</li>
+                    <li>Base de datos relacional en <strong>PostgreSQL</strong> con connection pooling parametrizado (<code>pg pool</code>) e integración multimedia en la nube mediante <strong>Multer</strong> y <strong>ImageKit CDN</strong>.</li>
+                    <li>SPA reactiva en <strong>React 18</strong>, <strong>Vite</strong> y <strong>Bootstrap 5</strong> con carrito persistente, panel de proveedores y suite de pruebas automatizadas en <strong>Jest</strong> y <strong>Supertest</strong>.</li>
                 </ul>
             </article>
 
-            <!-- Proyecto 2: GymSync -->
-            <article class="experiencia-item" style="margin-top: 8px;">
+            <!-- Proyecto 3: GymSync -->
+            <article class="experiencia-item" style="margin-top: 6px;">
                 <div class="item-header">
                     <h3>Desarrollador Móvil Android &ndash; Proyecto GymSync (Gestión de Gimnasios)</h3>
                     <span class="fecha">2024 &ndash; Actualidad</span>
                 </div>
-                <p class="institucion"><em>Universidad de San Buenaventura | Android Nativo &bull; Kotlin, Firebase, n8n, Make.com</em></p>
+                <p class="institucion"><em>Universidad de San Buenaventura &bull; Kotlin, Android Nativo, Firebase, n8n, Make.com</em></p>
                 <ul>
-                    <li>Desarrollo de aplicación nativa en <strong>Kotlin</strong> bajo arquitectura <strong>MVVM</strong> con <code>LiveData</code> y <code>SharedFlow</code>, consumiendo servicios externos mediante <strong>Retrofit 2</strong> y <strong>OkHttp</strong>.</li>
-                    <li>Sincronización en tiempo real con <strong>Cloud Firestore</strong> (listeners reactivos) y <strong>Firebase Auth</strong> con verificación forzada de correo y reglas de seguridad con roles (RBAC: Cliente / Admin).</li>
-                    <li>Orquestación de eventos asíncrona mediante <strong>n8n</strong> (Docker) y <strong>Make.com</strong> para procesamiento automático de reservas y notificaciones transaccionales vía Gmail API.</li>
-                    <li>Módulo de Administrador con gestión de catálogo (CRUD y cancelación en cascada), asistencias atómicas con <code>WriteBatch</code>, interfaz Edge-to-Edge y notificaciones nativas push (Android 13+).</li>
+                    <li>Aplicación nativa en <strong>Kotlin</strong> bajo arquitectura <strong>MVVM</strong> (<code>LiveData</code>, <code>SharedFlow</code>) con <strong>Retrofit 2/OkHttp</strong>, sincronización en tiempo real con <strong>Cloud Firestore</strong> y <strong>Firebase Auth</strong> (verificación de correo y Security Rules RBAC).</li>
+                    <li>Orquestación asíncrona orientada a eventos con <strong>n8n (Docker)</strong> y <strong>Make.com</strong> para procesamiento automático de reservas y notificaciones transaccionales vía Gmail API.</li>
+                    <li>Módulo de Administrador con CRUD de clases (borrado lógico y cancelación en cascada), asistencias atómicas (<code>WriteBatch</code>), compatibilidad Edge-to-Edge (Android 15+) y notificaciones push nativas (Android 13+).</li>
                 </ul>
             </article>
         </section>
@@ -81,10 +93,10 @@
             <ul class="skills-lista">
                 <li><strong>Lenguajes:</strong> Kotlin, Java, JavaScript (ES6+), SQL (PostgreSQL, MySQL), HTML5, CSS3.</li>
                 <li><strong>Móvil &amp; Android:</strong> Android SDK, MVVM, Retrofit 2, OkHttp, LiveData, SharedFlow, Jetpack Components, Notificaciones nativas.</li>
-                <li><strong>Frontend &amp; Web:</strong> React 18, Vite, React Router DOM, Bootstrap 5, Responsive Design, CSS Grid, Flexbox.</li>
-                <li><strong>Backend &amp; Cloud:</strong> Node.js, Express.js, Firebase (Cloud Firestore, Auth, Security Rules), REST APIs, JWT, Bcrypt, n8n, Make.com.</li>
-                <li><strong>Bases de Datos:</strong> PostgreSQL, MySQL, Cloud Firestore (Modelado relacional y NoSQL, consultas parametrizadas, batch writes).</li>
-                <li><strong>Herramientas &amp; Testing:</strong> Git, GitHub, Postman, Jest, Supertest, DBeaver, Android Studio, VS Code.</li>
+                <li><strong>Frontend &amp; Web:</strong> React 18 / 19, Vite, Tailwind CSS 4, Bootstrap 5, React Router DOM, Lucide React, Responsive Design, CSS Grid, Flexbox.</li>
+                <li><strong>Backend &amp; Cloud:</strong> Node.js, Express 4 / 5, Firebase (Cloud Firestore, Auth, Security Rules), REST APIs, JWT, Bcrypt, Twilio (SMS OTP), Nodemailer (SMTP), Multer, n8n, Make.com.</li>
+                <li><strong>Bases de Datos:</strong> PostgreSQL, PostGIS (Geolocalización), MySQL, Cloud Firestore (Modelado relacional y NoSQL, consultas parametrizadas, triggers, batch writes).</li>
+                <li><strong>Herramientas &amp; Testing:</strong> Git, GitHub, Docker, Postman, Jest, Supertest, DBeaver, Android Studio, VS Code.</li>
             </ul>
         </section>
 
